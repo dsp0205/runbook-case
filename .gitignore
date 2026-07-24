@@ -1,0 +1,10 @@
+﻿# Keep repo deploy-only
+web/node_modules/
+web/.next/
+web/out/
+web/.vercel/
+web/.env
+web/.env.*
+web/*.tsbuildinfo
+.DS_Store
+Thumbs.db
